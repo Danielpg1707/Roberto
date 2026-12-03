@@ -1,0 +1,41 @@
+/* Configuración general de la página */
+body {
+  font-family: Arial, sans-serif;
+  color: #333;
+  margin: 20px;
+  line-height: 1.4;
+}
+
+/* Título principal H1 */
+h1 {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Encabezados H2 con borde gris continuo inferior/alrededor */
+h2 {
+  border: 1px solid #777777;
+  padding: 4px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Primera lista (Datos del libro) con borde punteado rojo arriba y abajo */
+ul.lista-datos {
+  border-top: 2px dotted red;
+  border-bottom: 2px dotted red;
+  padding: 10px 0 10px 25px;
+  list-style-type: disc;
+}
+
+/* Segunda lista (Contenido del libro) con borde discontinuo verde completo */
+ul.lista-contenido {
+  border: 2px dashed green;
+  padding: 15px 15px 15px 35px;
+  list-style-type: disc;
+}
+
+/* Espaciado de los elementos de las listas */
+li {
+  margin-bottom: 5px;
+}

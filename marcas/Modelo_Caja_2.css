@@ -1,0 +1,63 @@
+/* Configuración general de la página */
+body {
+  font-family: Arial, sans-serif;
+  color: #333333;
+  margin: 0;
+  padding: 0;
+  line-height: 1.4;
+}
+
+/* H1 con borde azul (B: padding 10px, C: margin 30px arriba y abajo) */
+h1 {
+  font-size: 24px;
+  font-weight: bold;
+  border: 1px solid #0000ff;
+  padding: 10px;               /* B */
+  margin-top: 30px;            /* C */
+  margin-bottom: 30px;         /* C */
+}
+
+/* H2 con borde gris (D: padding 5px, E: margin 15px arriba y abajo) */
+h2 {
+  font-size: 18px;
+  font-weight: bold;
+  border: 1px solid #777777;
+  padding: 5px;                /* D */
+  margin-top: 15px;            /* E */
+  margin-bottom: 15px;         /* E */
+}
+
+/* Primera lista con borde verde (A: padding izq/der 10px, E: margin 15px arriba y abajo) */
+ul.lista-datos {
+  border: 1px solid #00ff00;
+  padding-left: 10px;          /* A */
+  padding-right: 10px;         /* A */
+  margin-top: 15px;            /* E */
+  margin-bottom: 15px;         /* E */
+  list-style-position: inside; /* Mantiene las viñetas dentro del borde verde */
+}
+
+/* Elementos individuales de la lista (F: margin de 15px entre elementos) */
+ul.lista-datos li {
+  margin-bottom: 15px;         /* F */
+}
+
+/* Párrafos generales */
+p {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+/* Segunda lista de contenido */
+ul.lista-contenido {
+  border: 1px solid #00ff00;
+  padding-left: 10px;
+  padding-right: 10px;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  list-style-position: inside;
+}
+
+ul.lista-contenido li {
+  margin-bottom: 15px;
+}

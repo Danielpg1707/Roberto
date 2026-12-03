@@ -1,0 +1,52 @@
+/* Color de fondo de la página */
+body {
+  background-color: #ccffcc; /* Verde claro de fondo */
+  color: #0000ff;           /* Texto azul general */
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  line-height: 1.4;
+}
+
+/* Título principal en rojo */
+.titulo-principal {
+  color: #ff0000;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+/* Subtítulos (H2) en granate/marrón oscuro */
+h2 {
+  color: #800000;
+  font-size: 22px;
+  margin-top: 25px;
+  margin-bottom: 10px;
+}
+
+/* Párrafos */
+p {
+  margin-bottom: 12px;
+}
+
+/* Negritas generales dentro de los párrafos en azul oscuro/negro según el texto */
+strong {
+  color: #0000cc;
+}
+
+/* Listas con viñetas */
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+/* Estilo para las etiquetas de acrónimos/conceptos destacados (HTML, CSS, URL...) */
+.resaltado-negro {
+  background-color: #000000;
+  color: #ffffff;
+  font-weight: bold;
+  font-style: italic;
+  padding: 1px 4px;
+  border-radius: 10px; /* Bordes redondeados como en la captura */
+}

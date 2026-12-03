@@ -1,0 +1,22 @@
+/* Configuración general */
+body {
+  font-family: Arial, sans-serif;
+  margin: 10px;
+}
+
+/* Contenedor Flexbox en columna */
+.menu {
+  display: flex;
+  flex-direction: column; /* Apila los elementos verticalmente */
+  gap: 5px;               /* Espacio uniforme entre los botones */
+  width: 90px;            /* Ancho fijo del menú */
+}
+
+/* Estilo de los botones */
+.item{
+    background-color: #8cced2; /* Color de fondo */
+    color: #333333;           /* Color del texto */
+    text-decoration: none;    /* Quita el subrayado del enlace */
+    padding: 10px 12px;        /* Relleno interno */
+    font-size: 14px;    
+}

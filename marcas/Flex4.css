@@ -1,0 +1,15 @@
+* {
+  box-sizing: border-box;
+  margin: 2px;
+  padding: 0;
+}
+
+.caja {
+  width: 200px;
+  height: 200px;
+  background-color: #c0dad0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+}

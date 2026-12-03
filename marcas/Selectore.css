@@ -1,0 +1,46 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.4;
+  margin: 30px;
+}
+
+/* Encabezado principal */
+h1 {
+  font-size: 1.3rem;
+  font-weight: normal;
+  margin-bottom: 1.2rem;
+}
+
+/* Enlaces por defecto (color anaranjado/teja y subrayados) */
+a {
+  color: #cc4d27;
+  text-decoration: underline;
+}
+
+/* Primer párrafo: texto en tono azul grisáceo */
+.primer-parrafo {
+  color: #3b6b9f;
+}
+
+/* Resaltado amarillo suave con texto en cursiva/azul */
+.destacado-amarillo {
+  background-color: #ffffcc;
+}
+
+/* Segundo párrafo: texto en gris oscuro */
+.segundo-parrafo {
+  color: #444444;
+}
+
+/* Resaltado negro con texto amarillo en negrita y cursiva */
+.destacado-negro {
+  background-color: #000000;
+  color: #ffff00;
+  font-weight: bold;
+  padding: 0 2px;
+}
+
+/* Tercer párrafo: texto en gris neutro */
+.tercer-parrafo {
+  color: #555555;
+}

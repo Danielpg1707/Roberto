@@ -1,0 +1,44 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body, html {
+  height: 100%;
+  font-family: sans-serif;
+}
+
+.contenedor {
+  display: flex;
+  height: 100vh;
+}
+
+.izquierda {
+  flex: 2;
+  background-color: #0f7c78;
+  color: white;
+  padding: 15px;
+  font-size: 14px;
+}
+
+.derecha {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.parte-alta {
+  flex: 1;
+  border-left: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+  padding: 15px;
+  font-size: 14px;
+}
+
+.parte-baja {
+  flex: 1;
+  border-left: 1px solid #ddd;
+  padding: 15px;
+  font-size: 14px;
+}

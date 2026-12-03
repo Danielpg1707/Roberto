@@ -1,0 +1,64 @@
+/* Configuración general */
+body {
+  font-family: Arial, sans-serif;
+  color: #333333;
+  margin: 30px;
+  line-height: 1.4;
+}
+
+/* Título principal centrado */
+.titulo-principal {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 30px;
+}
+
+/* Subtítulos */
+h2 {
+  font-size: 18px;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+/* --- SECCIÓN SUPERIOR (2 COLUMNAS) --- */
+.seccion-superior {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 30px;
+}
+
+.columna-datos {
+  flex: 1; /* Ocupa un ancho proporcional menor o igual */
+}
+
+.columna-datos ul {
+  padding-left: 20px;
+}
+
+.columna-datos li {
+  margin-bottom: 8px;
+}
+
+.columna-descripcion {
+  flex: 2; /* Ocupa más espacio horizontal que los datos */
+}
+
+.columna-descripcion p {
+  margin-bottom: 12px;
+}
+
+/* --- SECCIÓN CONTENIDO (3 COLUMNAS) --- */
+.seccion-contenido {
+  margin-top: 20px;
+}
+
+.tres-columnas {
+  display: flex;
+  gap: 20px;
+  margin-top: 15px;
+}
+
+.tres-columnas .columna {
+  flex: 1; /* Todas las columnas tienen exactamente el mismo ancho */
+  text-align: justify; /* Alineación del texto estilo periódico/revista */
+}
