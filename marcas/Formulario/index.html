@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formulario de Registro y Solicitud</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-name">Portal de Solicitudes</span>
+      </div>
+      <nav class="header-nav" aria-label="Navegación principal">
+        <a href="#datos-personales">Datos</a>
+        <a href="#direccion">Dirección</a>
+        <a href="#perfil-profesional">Perfil</a>
+        <a href="#preferencias">Preferencias</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <div class="container">
+      <section class="hero-card">
+        <span class="badge">Formulario completo</span>
+        <h1>Solicitud de inscripción y perfil</h1>
+        <p class="lead">
+          Completa los siguientes campos con tus datos actualizados. Los campos marcados con
+          <span class="required-mark">*</span> son obligatorios.
+        </p>
+      </section>
+
+      <form id="full-form" class="form-card" action="#" method="post" novalidate>
+        <!-- Sección 1: Datos personales -->
+        <fieldset id="datos-personales" class="form-section">
+          <legend class="section-title">1. Datos personales</legend>
+          <p class="section-desc">Información básica de identificación y contacto.</p>
+
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="nombre">Nombre <span class="required-mark">*</span></label>
+              <input type="text" id="nombre" name="nombre" placeholder="Ej. Lucía" required />
+            </div>
+
+            <div class="form-group">
+              <label for="apellidos">Apellidos <span class="required-mark">*</span></label>
+              <input type="text" id="apellidos" name="apellidos" placeholder="Ej. Fernández Soto" required />
+            </div>
+          </div>
+
+          <div class="grid-3">
+            <div class="form-group">
+              <label for="email">Correo electrónico <span class="required-mark">*</span></label>
+              <input type="email" id="email" name="email" placeholder="nombre@ejemplo.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="telefono">Teléfono <span class="required-mark">*</span></label>
+              <input type="tel" id="telefono" name="telefono" placeholder="+34 600 000 000" required />
+            </div>
+
+            <div class="form-group">
+              <label for="fecha-nacimiento">Fecha de nacimiento <span class="required-mark">*</span></label>
+              <input type="date" id="fecha-nacimiento" name="fecha_nacimiento" required />
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="documento">DNI / NIE / Pasaporte</label>
+              <input type="text" id="documento" name="documento" placeholder="Ej. 12345678A" />
+            </div>
+
+            <div class="form-group">
+              <label for="genero">Género</label>
+              <select id="genero" name="genero">
+                <option value="">Selecciona una opción</option>
+                <option value="femenino">Femenino</option>
+                <option value="masculino">Masculino</option>
+                <option value="no-binario">No binario</option>
+                <option value="prefiero-no-decir">Prefiero no indicarlo</option>
+              </select>
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- Sección 2: Dirección -->
+        <fieldset id="direccion" class="form-section">
+          <legend class="section-title">2. Dirección de residencia</legend>
+          <p class="section-desc">Ubicación postal para correspondencia y facturación.</p>
+
+          <div class="grid-2-wide">
+            <div class="form-group">
+              <label for="calle">Calle, plaza o avenida <span class="required-mark">*</span></label>
+              <input type="text" id="calle" name="calle" placeholder="Ej. Avenida de Castelao, 45" required />
+            </div>
+
+            <div class="form-group">
+              <label for="piso-puerta">Piso / Puerta / Escalera</label>
+              <input type="text" id="piso-puerta" name="piso_puerta" placeholder="Ej. 3º B" />
+            </div>
+          </div>
+
+          <div class="grid-3">
+            <div class="form-group">
+              <label for="codigo-postal">Código postal <span class="required-mark">*</span></label>
+              <input type="text" id="codigo-postal" name="codigo_postal" placeholder="Ej. 36209" required />
+            </div>
+
+            <div class="form-group">
+              <label for="ciudad">Ciudad / Localidad <span class="required-mark">*</span></label>
+              <input type="text" id="ciudad" name="ciudad" placeholder="Ej. Vigo" required />
+            </div>
+
+            <div class="form-group">
+              <label for="provincia">Provincia / Estado <span class="required-mark">*</span></label>
+              <input type="text" id="provincia" name="provincia" placeholder="Ej. Pontevedra" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="pais">País <span class="required-mark">*</span></label>
+            <select id="pais" name="pais" required>
+              <option value="ES" selected>España</option>
+              <option value="PT">Portugal</option>
+              <option value="FR">Francia</option>
+              <option value="MX">México</option>
+              <option value="AR">Argentina</option>
+              <option value="CO">Colombia</option>
+              <option value="CL">Chile</option>
+              <option value="OTRO">Otro país</option>
+            </select>
+          </div>
+        </fieldset>
+
+        <!-- Sección 3: Perfil profesional -->
+        <fieldset id="perfil-profesional" class="form-section">
+          <legend class="section-title">3. Perfil profesional y experiencia</legend>
+          <p class="section-desc">Cuéntanos sobre tu situación actual, sector y disponibilidad.</p>
+
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="situacion">Situación laboral <span class="required-mark">*</span></label>
+              <select id="situacion" name="situacion" required>
+                <option value="">Selecciona una opción</option>
+                <option value="empleado">Empleado/a por cuenta ajena</option>
+                <option value="autonomo">Autónomo/a / Freelance</option>
+                <option value="empresa">Propietario/a o socio/a de empresa</option>
+                <option value="estudiante">Estudiante</option>
+                <option value="busqueda">En búsqueda activa de empleo</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="experiencia">Años de experiencia</label>
+              <select id="experiencia" name="experiencia">
+                <option value="">Selecciona un rango</option>
+                <option value="0-1">Menos de 1 año</option>
+                <option value="1-3">1 a 3 años</option>
+                <option value="4-7">4 a 7 años</option>
+                <option value="8+">Más de 8 años</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="empresa">Empresa u organización</label>
+              <input type="text" id="empresa" name="empresa" placeholder="Nombre de tu empresa o centro" />
+            </div>
+
+            <div class="form-group">
+              <label for="web">Sitio web o portfolio</label>
+              <input type="url" id="web" name="web" placeholder="https://tu-sitio.com" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <span class="group-label">Modalidad preferida</span>
+            <div class="choice-row">
+              <label class="choice-item">
+                <input type="radio" name="modalidad" value="remoto" checked />
+                <span>Remoto</span>
+              </label>
+              <label class="choice-item">
+                <input type="radio" name="modalidad" value="hibrido" />
+                <span>Híbrido</span>
+              </label>
+              <label class="choice-item">
+                <input type="radio" name="modalidad" value="presencial" />
+                <span>Presencial</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="biografia">Presentación o comentarios adicionales</label>
+            <textarea
+              id="biografia"
+              name="biografia"
+              rows="5"
+              placeholder="Resume tu experiencia, objetivos o cualquier detalle que consideres relevante..."
+            ></textarea>
+            <small class="help-text">Máximo recomendado: 1.000 caracteres.</small>
+          </div>
+        </fieldset>
+
+        <!-- Sección 4: Preferencias y consentimientos -->
+        <fieldset id="preferencias" class="form-section">
+          <legend class="section-title">4. Preferencias y consentimientos</legend>
+          <p class="section-desc">Elige los temas de interés y revisa los permisos de contacto.</p>
+
+          <div class="form-group">
+            <span class="group-label">Áreas de interés</span>
+            <div class="choice-grid">
+              <label class="choice-item">
+                <input type="checkbox" name="intereses" value="desarrollo" />
+                <span>Desarrollo y tecnología</span>
+              </label>
+              <label class="choice-item">
+                <input type="checkbox" name="intereses" value="diseno" />
+                <span>Diseño y producto</span>
+              </label>
+              <label class="choice-item">
+                <input type="checkbox" name="intereses" value="marketing" />
+                <span>Marketing y crecimiento</span>
+              </label>
+              <label class="choice-item">
+                <input type="checkbox" name="intereses" value="gestion" />
+                <span>Gestión y operaciones</span>
+              </label>
+              <label class="choice-item">
+                <input type="checkbox" name="intereses" value="formacion" />
+                <span>Formación y eventos</span>
+              </label>
+              <label class="choice-item">
+                <input type="checkbox" name="intereses" value="innovacion" />
+                <span>Innovación y sostenibilidad</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="canal-contacto">Canal preferente de contacto</label>
+            <select id="canal-contacto" name="canal_contacto">
+              <option value="email">Correo electrónico</option>
+              <option value="telefono">Llamada telefónica</option>
+              <option value="mensajeria">Mensajería instantánea</option>
+            </select>
+          </div>
+
+          <div class="consent-box">
+            <label class="choice-item">
+              <input type="checkbox" name="novedades" value="si" />
+              <span>Deseo recibir boletines, novedades y convocatorias por correo electrónico.</span>
+            </label>
+
+            <label class="choice-item">
+              <input type="checkbox" name="privacidad" value="aceptado" required />
+              <span>
+                He leído y acepto la <a href="#privacidad">política de privacidad</a> y el tratamiento
+                de mis datos. <span class="required-mark">*</span>
+              </span>
+            </label>
+          </div>
+        </fieldset>
+
+        <!-- Barra de acciones -->
+        <div class="form-actions">
+          <button type="reset" class="btn btn-secondary">Limpiar formulario</button>
+          <button type="submit" class="btn btn-primary">Enviar solicitud</button>
+        </div>
+
+        <div id="form-feedback" class="feedback-box" role="status" aria-live="polite" hidden></div>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Portal de Solicitudes. Todos los derechos reservados.</p>
+      <div class="footer-links">
+        <a href="#privacidad">Privacidad</a>
+        <a href="#terminos">Términos</a>
+        <a href="#ayuda">Ayuda</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const form = document.getElementById("full-form");
+    const feedback = document.getElementById("form-feedback");
+
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        feedback.hidden = false;
+        feedback.className = "feedback-box feedback-error";
+        feedback.textContent = "Revisa los campos obligatorios marcados con * antes de enviar.";
+        return;
+      }
+
+      const data = new FormData(form);
+      const nombre = data.get("nombre");
+      const email = data.get("email");
+
+      feedback.hidden = false;
+      feedback.className = "feedback-box feedback-success";
+      feedback.textContent = `Solicitud preparada correctamente para ${nombre} (${email}). Conecta la acción del formulario a tu backend para guardarla.`;
+    });
+
+    form.addEventListener("reset", () => {
+      feedback.hidden = true;
+      feedback.textContent = "";
+    });
+  </script>
+</body>
+</html>
