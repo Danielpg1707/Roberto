@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barra Abierta</title>
+<meta name="description" content="Historia de siete destilados y ocho cocteles clásicos, con una botella 3D hecha solo con HTML y CSS.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,800;1,6..96,500;1,6..96,800&family=Special+Elite&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero" id="inicio">
+  <nav class="ancho nav" aria-label="Secciones">
+    <a class="marca" href="#inicio">Barra <em>Abierta</em></a>
+    <div class="nav-links"><a href="#destilados">Destilados</a><a href="#mezclas">Mezclas</a><a href="#registro">Registro</a></div>
+  </nav>
+  <div class="ancho hero-grid">
+    <div>
+      <p class="rotulo">Historias destiladas</p>
+      <h1>Cada trago tiene <em>pasado.</em></h1>
+      <p class="hero-sub">Siete destilados, ocho mezclas clásicas y la maqueta de un registro donde cada receta lleva su sello con fecha.</p>
+      <div class="acciones"><a class="btn" href="#registro">Ver el registro</a><a class="btn btn-linea" href="#destilados">Leer las historias</a></div>
+    </div>
+    <div class="escena" aria-hidden="true">
+      <div class="sombra"></div>
+      <div class="botella">
+        <div class="giro">
+          <div class="cil tapa"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i></div>
+          <div class="cil cuello"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i></div>
+          <div class="cil hombro"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i><i style="--i:12"></i><i style="--i:13"></i></div>
+          <div class="cil cuerpo"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i><i style="--i:12"></i><i style="--i:13"></i><i style="--i:14"></i><i style="--i:15"></i><i style="--i:16"></i><i style="--i:17"></i></div>
+          <b class="disco" style="--y:0px;--r:19px;--bg:#e7b65c"></b>
+          <b class="disco" style="--y:96px;--r:38px;--bg:#ffe6c22e"></b>
+          <b class="disco" style="--y:118px;--r:54px;--bg:#ffe6c224"></b>
+          <b class="disco" style="--y:147px;--r:53px;--bg:#f6b85a8c"></b>
+          <b class="disco" style="--y:340px;--r:54px;--bg:#7a350ae6"></b>
+        </div>
+        <div class="brillo"></div><div class="brillo"></div>
+        <div class="orbita"><span style="--i:0">Ron</span><span style="--i:1">Tequila</span><span style="--i:2">Whisky</span><span style="--i:3">Vodka</span><span style="--i:4">Ginebra</span><span style="--i:5">Mezcal</span><span style="--i:6">Aguardiente</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="seccion" id="destilados">
+  <div class="ancho">
+    <p class="rotulo">Siete botellas</p>
+    <h2>Los destilados</h2>
+    <p class="intro">Desliza el estante o elige una botella. Cada una cuenta de dónde salió lo que lleva dentro.</p>
+    <nav class="riel-indice" aria-label="Ir a un destilado"><a href="#ron">Ron</a><a href="#tequila">Tequila</a><a href="#whisky">Whisky</a><a href="#vodka">Vodka</a><a href="#ginebra">Ginebra</a><a href="#mezcal">Mezcal</a><a href="#aguardiente">Aguardiente</a></nav>
+  </div>
+  <div class="riel" id="riel" tabindex="0" aria-label="Estante de destilados. Usa las flechas izquierda y derecha.">
+    <article class="licor" id="ron" style="--liq:#8a3d12">
+      <div class="licor-foto"><div class="frasco"><b></b><span>Ron</span></div></div>
+      <p class="rotulo">Caribe · siglo XVII</p>
+      <h3>Ron</h3>
+      <p class="licor-hist">Nació de la melaza, el residuo que sobraba en las plantaciones de azúcar. En Barbados ya se destilaba hacia 1650 y lo llamaban kill-devil, el matadiablos. La marina británica lo repartió como ración diaria a sus marineros hasta 1970.</p>
+      <dl class="ficha"><div><dt>Se hace de</dt><dd>Melaza o jugo de caña</dd></div><div><dt>Graduación habitual</dt><dd>37,5–50 %</dd></div></dl>
+    </article>
+    <article class="licor" id="tequila" style="--liq:#d2a94e">
+      <div class="licor-foto"><div class="frasco" style="--bw:86px;--bh:92px;--nh:40px;--rad:10px"><b></b><span>Tequila</span></div></div>
+      <p class="rotulo">Jalisco, México · siglo XVI</p>
+      <h3>Tequila</h3>
+      <p class="licor-hist">Los pueblos del occidente de México ya fermentaban el agave. Con los alambiques que llegaron en el siglo XVI, ese fermento se volvió destilado. En 1795 la familia Cuervo recibió la primera licencia real para producirlo, y desde 1974 tiene denominación de origen.</p>
+      <dl class="ficha"><div><dt>Se hace de</dt><dd>Agave azul</dd></div><div><dt>Graduación habitual</dt><dd>35–55 %</dd></div></dl>
+    </article>
+    <article class="licor" id="whisky" style="--liq:#b8651b">
+      <div class="licor-foto"><div class="frasco" style="--bw:80px;--bh:106px;--nh:34px;--rad:24px 24px 6px 6px"><b></b><span>Whisky</span></div></div>
+      <p class="rotulo">Escocia e Irlanda · 1494</p>
+      <h3>Whisky</h3>
+      <p class="licor-hist">Su primera mención escrita está en las cuentas del rey de Escocia de 1494: malta para que fray John Cor hiciera aqua vitae. En gaélico era uisge beatha, agua de vida, y de ahí salió la palabra. Los años en barrica de roble le dan el color y buena parte del sabor.</p>
+      <dl class="ficha"><div><dt>Se hace de</dt><dd>Cebada y otros granos</dd></div><div><dt>Graduación habitual</dt><dd>40–46 %</dd></div></dl>
+    </article>
+    <article class="licor" id="vodka" style="--liq:#bcd3dc">
+      <div class="licor-foto"><div class="frasco" style="--bw:60px;--bh:126px;--nh:50px;--rad:14px 14px 6px 6px;--tapon:#c9ced2"><b></b><span>Vodka</span></div></div>
+      <p class="rotulo">Polonia y Rusia · Edad Media</p>
+      <h3>Vodka</h3>
+      <p class="licor-hist">Polonia y Rusia se disputan su invención. La palabra aparece en documentos polacos de 1405 y viene de woda, agua. Empezó como remedio de botica. La destilación en columna del siglo XIX lo convirtió en el destilado neutro que hoy conocemos.</p>
+      <dl class="ficha"><div><dt>Se hace de</dt><dd>Grano o papa</dd></div><div><dt>Graduación habitual</dt><dd>37,5–40 %</dd></div></dl>
+    </article>
+    <article class="licor" id="ginebra" style="--liq:#6fae98">
+      <div class="licor-foto"><div class="frasco" style="--bw:78px;--bh:104px;--nh:36px;--rad:6px"><b></b><span>Ginebra</span></div></div>
+      <p class="rotulo">Países Bajos · siglo XVII</p>
+      <h3>Ginebra</h3>
+      <p class="licor-hist">Su abuela es la jenever holandesa, un destilado de grano con enebro que se vendía como medicina. Los soldados ingleses se la llevaron a casa, y Londres vivió entre 1720 y 1751 la Gin Craze, una fiebre que obligó al Parlamento a regularla.</p>
+      <dl class="ficha"><div><dt>Se hace de</dt><dd>Grano y bayas de enebro</dd></div><div><dt>Graduación habitual</dt><dd>37,5–47 %</dd></div></dl>
+    </article>
+    <article class="licor" id="mezcal" style="--liq:#cfc48e">
+      <div class="licor-foto"><div class="frasco" style="--bw:82px;--bh:96px;--nh:44px;--rad:38px 38px 10px 10px;--tapon:#8a5a2b"><b></b><span>Mezcal</span></div></div>
+      <p class="rotulo">Oaxaca, México</p>
+      <h3>Mezcal</h3>
+      <p class="licor-hist">El nombre viene del náhuatl mexcalli, agave cocido. El corazón de la planta se asa en hornos de tierra, y de ahí sale su ahumado. Se hace con decenas de especies de agave. El tequila es, en rigor, un mezcal de una sola: el agave azul.</p>
+      <dl class="ficha"><div><dt>Se hace de</dt><dd>Agaves varios</dd></div><div><dt>Graduación habitual</dt><dd>36–55 %</dd></div></dl>
+    </article>
+    <article class="licor" id="aguardiente" style="--liq:#dfe7ea">
+      <div class="licor-foto"><div class="frasco" style="--bw:60px;--bh:122px;--nh:48px;--rad:26px 26px 6px 6px;--tapon:#c3271f"><b></b><span>Guaro</span></div></div>
+      <p class="rotulo">Colombia · Andes</p>
+      <h3>Aguardiente</h3>
+      <p class="licor-hist">Caña de azúcar y anís. En Colombia cada región defiende el suyo, y durante décadas las licoreras de cada departamento tuvieron el monopolio de producirlo. Se toma solo, en copita, y casi nunca sin compañía.</p>
+      <dl class="ficha"><div><dt>Se hace de</dt><dd>Caña y anís</dd></div><div><dt>Graduación habitual</dt><dd>24–29 %</dd></div></dl>
+    </article>
+  </div>
+</section>
+
+<section class="seccion" id="mezclas">
+  <div class="ancho">
+    <p class="rotulo">Ocho clásicos</p>
+    <h2>Las mezclas</h2>
+    <p class="intro">Cada vaso muestra la receta en capas, a escala de sus medidas. Varias de estas historias tienen más de una versión; aquí va la mejor documentada.</p>
+    <div class="carta">
+
+      <article class="mezcla">
+        <div class="mezcla-top">
+          <div class="vidrio"><div class="vaso" role="img" aria-label="Tres capas iguales"><i style="--ml:30;--c:#e6e1d6"></i><i style="--ml:30;--c:#d3202b"></i><i style="--ml:30;--c:#6b1f1c"></i></div></div>
+          <div><p class="rotulo">Florencia · 1919</p><h3>Negroni</h3>
+            <ul class="partes"><li style="--c:#e6e1d6">Ginebra <b>30 ml</b></li><li style="--c:#d3202b">Campari <b>30 ml</b></li><li style="--c:#6b1f1c">Vermut rojo <b>30 ml</b></li></ul></div>
+        </div>
+        <p class="mezcla-hist">Se cuenta que el conde Camillo Negroni pidió en el Caffè Casoni que le reforzaran su Americano: fuera la soda, adentro la ginebra. El barman Fosco Scarselli cambió además el limón por naranja para distinguirlo.</p>
+        <p class="mezcla-pie">Vaso corto, un hielo grande y piel de naranja.</p>
+      </article>
+
+      <article class="mezcla">
+        <div class="mezcla-top">
+          <div class="vidrio"><div class="vaso copa" role="img" aria-label="Capas de ron, lima y almíbar"><i style="--ml:60;--c:#ece6d8"></i><i style="--ml:25;--c:#b9d36a"></i><i style="--ml:15;--c:#f4e3a0"></i></div><span class="tallo"></span></div>
+          <div><p class="rotulo">Cuba · hacia 1898</p><h3>Daiquirí</h3>
+            <ul class="partes"><li style="--c:#ece6d8">Ron blanco <b>60 ml</b></li><li style="--c:#b9d36a">Jugo de lima <b>25 ml</b></li><li style="--c:#f4e3a0">Almíbar <b>15 ml</b></li></ul></div>
+        </div>
+        <p class="mezcla-hist">Lleva el nombre de una playa y una mina de hierro cerca de Santiago de Cuba. Se le atribuye a Jennings Cox, un ingeniero estadounidense que trabajaba allí. El Floridita de La Habana lo hizo famoso.</p>
+        <p class="mezcla-pie">Agitado con hielo y servido en copa fría, sin adornos.</p>
+      </article>
+
+      <article class="mezcla">
+        <div class="mezcla-top">
+          <div class="vidrio"><div class="vaso alto" role="img" aria-label="Capas de ron, lima, azúcar y soda"><i style="--ml:60;--c:#bfe3ee"></i><i style="--ml:50;--c:#ece6d8"></i><i style="--ml:25;--c:#b9d36a"></i><i style="--ml:10;--c:#f4e3a0"></i></div></div>
+          <div><p class="rotulo">La Habana · siglo XIX</p><h3>Mojito</h3>
+            <ul class="partes"><li style="--c:#bfe3ee">Soda <b>60 ml</b></li><li style="--c:#ece6d8">Ron blanco <b>50 ml</b></li><li style="--c:#b9d36a">Jugo de lima <b>25 ml</b></li><li style="--c:#f4e3a0">Azúcar <b>2 cdtas</b></li></ul></div>
+        </div>
+        <p class="mezcla-hist">Su antepasado sería El Draque, un remedio de aguardiente de caña, lima y menta del siglo XVI ligado a la tripulación de Francis Drake. Con ron, hielo y soda se volvió el trago de La Habana.</p>
+        <p class="mezcla-pie">Vaso alto, hierbabuena apenas machacada y hielo picado.</p>
+      </article>
+
+      <article class="mezcla">
+        <div class="mezcla-top">
+          <div class="vidrio"><div class="vaso copa" role="img" aria-label="Capas de tequila, triple sec y lima"><i style="--ml:50;--c:#e9dcae"></i><i style="--ml:25;--c:#f1a340"></i><i style="--ml:25;--c:#b9d36a"></i></div><span class="tallo"></span></div>
+          <div><p class="rotulo">México · años 30 y 40</p><h3>Margarita</h3>
+            <ul class="partes"><li style="--c:#e9dcae">Tequila <b>50 ml</b></li><li style="--c:#f1a340">Triple sec <b>25 ml</b></li><li style="--c:#b9d36a">Jugo de lima <b>25 ml</b></li></ul></div>
+        </div>
+        <p class="mezcla-hist">Nadie sabe quién la inventó. Tijuana, Ensenada, Ciudad Juárez y Acapulco tienen cada una su versión, todas entre 1935 y 1948. Lo más probable es que sea un Daisy hecho con tequila: margarita es daisy en español.</p>
+        <p class="mezcla-pie">Copa con medio borde de sal.</p>
+      </article>
+
+      <article class="mezcla">
+        <div class="mezcla-top">
+          <div class="vidrio"><div class="vaso" role="img" aria-label="Whiskey con un fondo de azúcar y amargo"><i style="--ml:60;--c:#b5651d"></i><i style="--ml:5;--c:#f4e3a0"></i><i style="--ml:3;--c:#5a1a12"></i></div></div>
+          <div><p class="rotulo">Estados Unidos · siglo XIX</p><h3>Old Fashioned</h3>
+            <ul class="partes"><li style="--c:#b5651d">Bourbon o rye <b>60 ml</b></li><li style="--c:#f4e3a0">Azúcar <b>1 terrón</b></li><li style="--c:#5a1a12">Angostura <b>2 golpes</b></li></ul></div>
+        </div>
+        <p class="mezcla-hist">En 1806 un periódico de Nueva York definió el cocktail como licor, azúcar, agua y amargos. Décadas después, con los bares llenos de inventos, los clientes de siempre pedían el suyo a la antigua: old-fashioned.</p>
+        <p class="mezcla-pie">Vaso corto, hielo grande y piel de naranja.</p>
+      </article>
+
+      <article class="mezcla">
+        <div class="mezcla-top">
+          <div class="vidrio"><div class="vaso alto" role="img" aria-label="Capas de ron, piña y crema de coco"><i style="--ml:50;--c:#ece6d8"></i><i style="--ml:50;--c:#f3cf4a"></i><i style="--ml:30;--c:#fbf3e4"></i></div></div>
+          <div><p class="rotulo">San Juan · 1954</p><h3>Piña Colada</h3>
+            <ul class="partes"><li style="--c:#ece6d8">Ron blanco <b>50 ml</b></li><li style="--c:#f3cf4a">Jugo de piña <b>50 ml</b></li><li style="--c:#fbf3e4">Crema de coco <b>30 ml</b></li></ul></div>
+        </div>
+        <p class="mezcla-hist">Ramón Marrero, barman del Caribe Hilton, dijo haberla creado en 1954 tras tres meses de pruebas. El restaurante Barrachina, también en San Juan, reclama el mérito. Puerto Rico la declaró su bebida nacional en 1978.</p>
+        <p class="mezcla-pie">Licuada con hielo, con un trozo de piña en el borde.</p>
+      </article>
+
+      <article class="mezcla">
+        <div class="mezcla-top">
+          <div class="vidrio"><div class="vaso jarra" role="img" aria-label="Capas de ginger beer, vodka y lima"><i style="--ml:120;--c:#d9b26a"></i><i style="--ml:45;--c:#e4e9ec"></i><i style="--ml:10;--c:#b9d36a"></i></div><span class="asa"></span></div>
+          <div><p class="rotulo">Los Ángeles · 1941</p><h3>Moscow Mule</h3>
+            <ul class="partes"><li style="--c:#d9b26a">Ginger beer <b>120 ml</b></li><li style="--c:#e4e9ec">Vodka <b>45 ml</b></li><li style="--c:#b9d36a">Jugo de lima <b>10 ml</b></li></ul></div>
+        </div>
+        <p class="mezcla-hist">La versión más repetida habla de tres productos que no se vendían: un vodka, una ginger beer y unas jarras de cobre. Sus dueños los juntaron en el Cock 'n' Bull de Hollywood y le pusieron nombre ruso a un invento californiano.</p>
+        <p class="mezcla-pie">Jarra de cobre con mucho hielo y una rodaja de lima.</p>
+      </article>
+
+      <article class="mezcla">
+        <div class="mezcla-top">
+          <div class="vidrio"><div class="vaso alto" role="img" aria-label="Tres partes de tónica por una de ginebra"><i style="--ml:150;--c:#bfe3ee"></i><i style="--ml:50;--c:#e6e1d6"></i></div></div>
+          <div><p class="rotulo">India británica · siglo XIX</p><h3>Gin Tonic</h3>
+            <ul class="partes"><li style="--c:#bfe3ee">Agua tónica <b>150 ml</b></li><li style="--c:#e6e1d6">Ginebra <b>50 ml</b></li></ul></div>
+        </div>
+        <p class="mezcla-hist">La quinina protegía de la malaria, pero era amarguísima. Los oficiales británicos en la India la bajaban con agua, azúcar, lima y su ración de ginebra. El remedio terminó siendo el motivo.</p>
+        <p class="mezcla-pie">Vaso alto o copa balón, hielo hasta arriba y piel de limón.</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="seccion registro" id="registro">
+  <div class="ancho">
+    <p class="rotulo">Registro abierto · maqueta</p>
+    <h2>Tu mezcla, con sello</h2>
+    <p class="intro">La idea: cualquiera sube su receta sin dar su nombre y queda sellada con la fecha y la hora de subida. Esta página está hecha solo con HTML y CSS, así que enseña el diseño del formulario y de los certificados. Para guardar mezclas de verdad haría falta un servidor.</p>
+    <div class="reg-grid">
+
+      <!-- Para que el formulario guardara de verdad necesitaría un servidor:
+           <form action="guardar.php" method="post"> y un botón type="submit". -->
+      <form class="papel form" id="form-mezcla">
+        <h3>Solicitud de registro</h3>
+        <label for="f-nombre">Nombre de la mezcla</label>
+        <input id="f-nombre" name="nombre" maxlength="60" required autocomplete="off" placeholder="Ej. Atardecer en El Poblado">
+        <label for="f-base">Base</label>
+        <select id="f-base" name="base"><option>Ron</option><option>Tequila</option><option>Whisky</option><option>Vodka</option><option>Ginebra</option><option>Mezcal</option><option>Aguardiente</option><option>Otra base</option><option>Sin alcohol</option></select>
+        <label for="f-ingredientes">Ingredientes y medidas</label>
+        <textarea id="f-ingredientes" name="ingredientes" rows="4" maxlength="500" required placeholder="Uno por línea, con su medida"></textarea>
+        <label for="f-preparacion">Preparación</label>
+        <textarea id="f-preparacion" name="preparacion" rows="4" maxlength="700" required placeholder="Paso a paso, vaso y adorno"></textarea>
+        <label for="f-historia">Cómo nació <span>(opcional)</span></label>
+        <textarea id="f-historia" name="historia" rows="3" maxlength="500" placeholder="La noche, el error o la idea de donde salió"></textarea>
+        <label for="f-alias">Alias <span>(opcional)</span></label>
+        <input id="f-alias" name="alias" maxlength="24" autocomplete="off" placeholder="Anónimo">
+
+        <p class="falta">Escribe el nombre, los ingredientes y la preparación para probar el sello.</p>
+        <!-- Interruptor hecho solo con CSS: la casilla oculta enciende el sello -->
+        <input class="oculto" type="checkbox" id="sellar">
+        <label class="btn" for="sellar"><span class="si-no">Probar el sello</span><span class="si-si">Quitar el sello</span></label>
+        <div class="resultado">
+          <div class="sello"><span>Sello de</span><b>muestra</b><span>sin guardar</span></div>
+          <p>Así caería el sello sobre tu receta. Lo que escribiste no se guarda ni se envía a ningún sitio.</p>
+        </div>
+        <p class="letra-chica">En una versión con servidor, el sello llevaría la fecha y la hora de subida y un número de registro. Sería una constancia dentro de la página, no una patente ni un registro legal.</p>
+      </form>
+
+      <div>
+        <p class="rotulo muro-titulo">Dos certificados de muestra</p>
+        <div class="muro">
+
+          <article class="cert papel">
+            <header class="cert-cab"><span class="cert-num">N.º BA-2026-MUESTRA-1</span><span class="chip">Aguardiente</span></header>
+            <div class="sello"><span>Muestra</span><b>18 dic 2026</b><span>16:21 h</span></div>
+            <h3>Atardecer en El Poblado</h3>
+            <p class="cert-por">Presentada por <b>Anónimo</b></p>
+            <h4>Ingredientes</h4>
+            <ul class="lista"><li>45 ml de aguardiente</li><li>20 ml de jugo de lulo</li><li>15 ml de almíbar de panela</li><li>Soda y una rodaja de limón</li></ul>
+            <h4>Preparación</h4>
+            <p class="cert-texto">Agita el aguardiente, el lulo y el almíbar con hielo. Cuela en vaso alto con hielo nuevo y completa con soda.</p>
+            <footer class="cert-pie"><span>Certificado de muestra. La fecha del sello es un ejemplo.</span></footer>
+          </article>
+
+          <article class="cert papel">
+            <header class="cert-cab"><span class="cert-num">N.º BA-2026-MUESTRA-2</span><span class="chip">Sin alcohol</span></header>
+            <div class="sello"><span>Muestra</span><b>18 dic 2026</b><span>16:34 h</span></div>
+            <h3>Limonada de coco</h3>
+            <p class="cert-por">Presentada por <b>Anónimo</b></p>
+            <h4>Ingredientes</h4>
+            <ul class="lista"><li>120 ml de crema de coco</li><li>Jugo de 2 limones</li><li>2 cucharadas de azúcar</li><li>Mucho hielo</li></ul>
+            <h4>Preparación</h4>
+            <p class="cert-texto">Licúa todo hasta que quede como granizado. Sirve en vaso alto con ralladura de limón.</p>
+            <h4>Cómo nació</h4>
+            <p class="cert-texto">Es un clásico de la costa Caribe de Colombia.</p>
+            <footer class="cert-pie"><span>Certificado de muestra. La fecha del sello es un ejemplo.</span></footer>
+          </article>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="pie">
+  <div class="ancho">
+    <p>Barra Abierta. Página informativa sobre la historia de las bebidas. El alcohol es solo para mayores de edad.</p>
+  </div>
+</footer>
+
+</body>
+</html>
